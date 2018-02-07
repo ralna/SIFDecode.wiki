@@ -1,0 +1,9 @@
+<h2>SIFDecode, a decoder for optimization problems written in Standard Input Format (SIF)</h2>
+
+<p align="justify">
+<b>SIFDecode</b> translates a given optimization problems written in Standard Input Format into
+component Fortran evaluation subprograms and data that glues the components together. The 
+output from the package may subsequently be used by CUTEst and GALAHAD. </p>
+
+<p align="justify">
+See the CUTEst <a href="https://github.com/ralna/CUTEst/wiki">wiki</a> for download and installation instructions and further details.</p>
